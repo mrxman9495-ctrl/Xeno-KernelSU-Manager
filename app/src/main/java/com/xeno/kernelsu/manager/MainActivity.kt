@@ -29,7 +29,7 @@ import java.io.FileOutputStream
  * Real functionality only. Nothing here fakes root:
  *  - Root is tested with an actual `su -c id` call.
  *  - KernelSU is detected from /data/adb/ksu, the ksud binary and module dirs.
- *  - Modules are listed from /data/adb/modules/*/module.prop via root shell and
+ *  - Modules are listed from module.prop files under /data/adb/modules via root shell and
  *    managed with the documented ksud CLI:
  *      ksud module install <zip> | enable <id> | disable <id> |
  *      uninstall <id> | restore <id> | list
